@@ -4,7 +4,7 @@ Any links, references, or mentions in class will be added here each week.
 * [Additional Resources](#additional-resources)
   * [Art / Inspiration sites](#art--inspiration-sites)
   * [Creative tech projects](#creative-tech-projects)
-  * [Bots & AI](#bot--ai)
+  * [Bots & AI](#bots--ai)
   * [Physical computing & wearables](#physical-computing--wearables)
   * [Virtual & augmented Reality](#virtual--augmented-reality)
   * [Hardware](#hardware)
@@ -84,12 +84,12 @@ Many of the links below have been recommended by others as having been substanti
 
 
 #### Virtual & augmented reality
-* with.in: Chris Milk's startup
+* (with.in](http://with.in): Chris Milk's startup
 
 
 #### Hardware
 
-* [Arduino](http://arduino.cc]
+* [Arduino](http://arduino.cc)
 * [Adafruit: Internet of things for makers](https://adafruit.com)
 
 
