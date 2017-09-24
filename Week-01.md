@@ -1,6 +1,6 @@
 ## Assignments
 
-* Finish the Intro to CSS, More HTML tags, CSS text properties sections of [Khan Academy Tutorial](https://www.khanacademy.org/computing/computer-programming/html-css).
+* Finish the _Intro to HTML_, _Intro to CSS_, _More HTML tags_, and _CSS text properties_ sections of [Khan Academy Tutorial](https://www.khanacademy.org/computing/computer-programming/html-css).
 * Add at least one more web page to your introduction web site. Link this page from the main index.html file. And experiment with styling both pages with fonts and colors using CSS. Save your HTML and CSS files into a new folder.
 * Create a new repository on Github. Using the SourceTree GUI, push your updated web site (the folder with your HTML & CSS files) to this repo.
 * Read and watch the following. Come to the next class with questions, something that you agree/disagree with or were surprised by.
