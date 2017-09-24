@@ -11,6 +11,8 @@ Any links, references, or mentions in class will be added here each week.
   * [Additional technical resources](#additional-technical-resources)
 
 
+***
+
 ## Week 01 (10/2)
 
 #### Downloads
