@@ -1,0 +1,1 @@
+_Final project information will be discussed and available at Week 5 (11/6)._
