@@ -1,4 +1,4 @@
-Each week, any links, references, or additional notes will be added here.
+Any links, references, or mentions in class will be added here each week.
 
 
 ## Week 1 (10/2)
