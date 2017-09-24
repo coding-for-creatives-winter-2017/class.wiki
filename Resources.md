@@ -25,6 +25,8 @@ Any links, references, or mentions in class will be added here each week.
 * [GitHub](https://github.com)
 
 
+***
+
 ## Additional Resources
 
 Many of the links below have been recommended by others as having been substantially important for them in their careers as engineers, developers, and creative technologists. These books & resources may come in handy during and after this course. They are not required, but are recommended.
