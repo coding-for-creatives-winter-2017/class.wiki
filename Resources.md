@@ -1,7 +1,17 @@
 Any links, references, or mentions in class will be added here each week.
 
+* [Week 01](#week-1-102)
+* [Additional Resources](#additional-resources)
+  * [Art / Inspiration sites](#art--inspiration-sites)
+  * [Creative tech projects](#creative-tech-projects)
+  * [Bots & AI](#bot--ai)
+  * [Physical computing & wearables](#physical-computing--wearables)
+  * [Virtual & augmented Reality](#virtual--augmented-reality)
+  * [Hardware](#hardware)
+  * [Additional technical resources](#additional-technical-resources)
 
-## Week 1 (10/2)
+
+## Week 01 (10/2)
 
 #### Downloads
 * [SourceTree](https://www.sourcetreeapp.com/) - Graphical User Interface (GUI) for managing Github files
@@ -33,6 +43,7 @@ Many of the links below have been recommended by others as having been substanti
 #### Creative tech projects
 
 * [3D graffiti sculptures](#) by Evan Roth
+* [Shaved Bieber](#) by Greg Leuch
 * MoMA Talk to Me exhibition
 * [Free Art & Technology Lab (FAT Lab)](http://fffff.at)
 * MIT Media Lab generative identity
@@ -72,20 +83,20 @@ Many of the links below have been recommended by others as having been substanti
 * MaKey MaKey
 
 
-#### Virtual reality
+#### Virtual & augmented reality
 * with.in: Chris Milk's startup
+
+
+#### Hardware
+
+* [Arduino](http://arduino.cc]
+* [Adafruit: Internet of things for makers](https://adafruit.com)
 
 
 #### Additional technical resources
 * [Github gists](https://gist.github.com), for simple code sharing
 * [Codepen.io](https://codepen.io), interface for browsing, sharing, & building interactive JS/CSS components
 * [Markdown Syntax](https://daringfireball.net/projects/markdown/syntax), the syntax used by this wiki and many other "coder" text editors. You can also use this [cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
-
-
-#### Physical computing
-
-* [Arduino](http://arduino.cc]
-* [Adafruit: Internet of things for makers](https://adafruit.com)
 
 
 
