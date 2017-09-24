@@ -10,6 +10,12 @@
   * [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham
   * [Artists are hackers](https://www.youtube.com/watch?v=2DSe4o45i3o) talk _(video)_
   * [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly go over. We'll be using the command line for the basics --  managing files & running scripts. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
+  * GitHub for Beginners
+    * [Part 1 - Don’t Get Scared, Get Started](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)
+    * [Part 2 - Commit, Push And Go](https://readwrite.com/2013/10/02/github-for-beginners-part-2/)
+
+## Downloads
+* [SourceTree](https://www.sourcetreeapp.com/) - Graphical User Interface (GUI) for managing Github files
 
 ## Resources
 * [HTML Elements Reference](http://www.w3schools.com/html/html_elements.asp) (simple, w3schools)
@@ -17,3 +23,4 @@
 * [HTML Cheat Sheet](http://www.simplehtmlguide.com/cheatsheet.php)
 * [CSS Cheat Sheet](https://makeawebsitehub.com/css3-mega-cheat-sheet/)
 * [CSSReference.io](http://cssreference.io/)
+* [GitHub](https://github.com)
