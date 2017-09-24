@@ -1,0 +1,1 @@
+* [Syllabus](https://github.com/coding-for-creatives-winter-2017/class/blob/master/README.md)
