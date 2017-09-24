@@ -1,5 +1,3 @@
-# Group Presentation Schedule
-
 Students will be given a variety of topics regarding new technology and practices. Students will be assigned into groups of 2-3 and will create a presentation on one of the given topics. Presentations should discuss what the technology can do, how it works, what useful applications it has, examples & use cases, and outline how they would create a project using that technology.
 
 ## Topics
