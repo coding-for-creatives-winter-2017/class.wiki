@@ -10,4 +10,4 @@ Assignments are due **Monday by 8am**. As a technical course, it’s important t
 
 You can also find information regarding group assignments, final project information, and resources by tapping on the wiki links.
 
-The full syllabus can be found in the README.md document.
+The full syllabus can be found in the [README.md](https://github.com/coding-for-creatives-winter-2017/class/blob/master/README.md) document.
