@@ -16,7 +16,8 @@ Any links, references, or mentions in class will be added here each week.
 ## Week 01 (10/2)
 
 #### Downloads
-* [SourceTree](https://www.sourcetreeapp.com/) - Graphical User Interface (GUI) for managing Github files
+* ~[SourceTree](https://www.sourcetreeapp.com/) - Graphical User Interface (GUI) for managing Github files~
+* [GitHub Desktop](https://desktop.github.com/) - GitHub's graphical user interface (GUI) for managing GitHub files
 
 #### Resources
 * [HTML Elements Reference](http://www.w3schools.com/html/html_elements.asp) (simple, w3schools)
