@@ -15,7 +15,8 @@
     * [Part 2 - Commit, Push And Go](https://readwrite.com/2013/10/02/github-for-beginners-part-2/)
 
 ## Downloads
-* [SourceTree](https://www.sourcetreeapp.com/) - Graphical User Interface (GUI) for managing Github files
+* ~[SourceTree](https://www.sourcetreeapp.com/) - Graphical User Interface (GUI) for managing Github files~
+* [GitHub Desktop](https://desktop.github.com/) - GitHub's graphical user interface (GUI) for managing GitHub files
 
 ## Resources
 * [HTML Elements Reference](http://www.w3schools.com/html/html_elements.asp) (simple, w3schools)
