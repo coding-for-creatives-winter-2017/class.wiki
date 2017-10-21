@@ -7,12 +7,12 @@
   * [2.3 - Objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&index=8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 * Check out references for shapes and colors in [p5.js references](http://p5js.org/reference/)
 * Coding:
-  * Set up your p5.js sketch file p5.js ([example code](#))
+  * Set up your p5.js sketch file p5.js ([example code](https://github.com/coding-for-creatives-winter-2017/examples/tree/master/p5.js-Setup))
   * Do something interesting with geometric shapes!
     * Create a sketch using shapes and colors (stroke, fill, color, background, transparency)
     * Create your own variables
     * Experiment with variables mouseX and mouseY, and function mousePressed()
-  * Push your files to Week 4 folder in your coding-for-creatives-class repository ([example](#))
+  * Push your files to Week 4 folder in your coding-for-creatives-class repository ([example](https://github.com/coding-for-creatives-winter-2017/examples/tree/master/Week-04))
 
 ## Code
 It is best to use the latest version of p5.js in your project. You can use this `<script>` tag to use the latest from their web site.
@@ -23,4 +23,4 @@ It is best to use the latest version of p5.js in your project. You can use this 
 ## Resources
 * [p5.js getting started](http://p5js.org/get-started/)
 * [p5.js references](http://p5js.org/reference/)
-* [p5.js set up example code](#)
+* [p5.js set up example code](https://github.com/coding-for-creatives-winter-2017/examples/tree/master/p5.js-Setup)
