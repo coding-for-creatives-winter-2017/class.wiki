@@ -14,6 +14,11 @@
     * Experiment with variables mouseX and mouseY, and function mousePressed()
   * Push your files to Week 4 folder in your coding-for-creatives-class repository ([example](#))
 
+## Code
+It is best to use the latest version of p5.js in your project. You can use this `<script>` tag to use the latest from their web site.
+```
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/p5.js"></script>
+```
 
 ## Resources
 * [p5.js getting started](http://p5js.org/get-started/)
