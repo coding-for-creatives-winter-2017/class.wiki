@@ -12,8 +12,7 @@
 ## Resources
 * [p5.js getting started](http://p5js.org/get-started/)
 * [p5.js references](http://p5js.org/reference/)
-* [p5.js setup example code](#)
-* [p5.js mobile examples](#)
+* [p5.js setup example code](https://github.com/coding-for-creatives-winter-2017/examples/tree/master/p5.js-Setup) _(From last week)_
 * [Nature of code examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/)
 * [Nature of code book](http://natureofcode.com/book/)
 * [Head tracker JS implementation](https://glitch.com/edit/#!/threejs-headtrackr)
