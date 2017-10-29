@@ -2,30 +2,34 @@ Students will be given a variety of topics regarding new technology and practice
 
 ## Topics
 
-* _TBD_
+* **Augmented & Virtual Reality**<br>Our visual world will become smarter and unreal. What can you design for creating spectacular experiences?
+* **Bitcoin, Blockchain & Cryptocurrency**<br>How can cryptocurrency & blockchain technologies shape a new version of the Web & financial world markets?
+* **Conversational Interfaces (Bots & Voice)**<br>Voice and text are powering a new frontier of apps. How can you create exciting apps using text and voice?
+* **Internet of Things (Devices)**<br>From watches to washing machines, how will our everyday life change with these devices?
+* **Machine Learning & Artificial Intelligence**<br>ML & AI aim to make us smarter. How and what can we expect from these new technologies?
 
 
 ## Presentation Schedule
 
-### Week 4 (10/30)
-* Group assignments
+### Week 5 (10/30)
+* Group assignments, topics, and presentation discussion.
+
+| Group | Topic | Students |
+|-------|-------|----------|
+| 1     | _TBD_ | @danatgold, @jrkgonzalez |
+| 2     | _TBD_ | @luispaladino, @maaikepull |
+| 3     | _TBD_ | @molliecoyne4, @rpower10 |
+| 4     | _TBD_ | @sunjaybahadur, @alliebsmith |
+
+_Originally posted [here](https://coding-for-creatives-winter-2017.github.io/examples/Group-Picker)_
 
 
-### Week 5 (11/6)
+### Week 6 (11/6)
+* **Group 1** - _TBD_
 
-**_TBD_**
+### Week 7 (11/13)
+* **Group 2** - _TBD_
 
-
-### Week 6 (11/13)
-
-**_TBD_**
-
-
-### Week 7 (11/20)
-
-**_TBD_**
-
-
-### Week 8 (11/27)
-
-**_TBD_**
+### Week 9 (11/27)
+* **Group 3** - _TBD_
+* **Group 4** - _TBD_
