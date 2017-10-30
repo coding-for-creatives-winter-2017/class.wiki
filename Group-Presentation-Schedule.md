@@ -27,9 +27,10 @@ _Originally posted [here](https://coding-for-creatives-winter-2017.github.io/exa
 * Group assignments, topics, and presentation discussion.
 
 ### Week 6 (11/6)
-* **Group 1** - _TBD_
+* _N/A_
 
 ### Week 7 (11/13)
+* **Group 1** - _TBD_
 * **Group 2** - _TBD_
 
 ### Week 7 (11/20)
