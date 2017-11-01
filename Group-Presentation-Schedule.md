@@ -1,13 +1,15 @@
+## Assignment
+
 Students will be given a variety of topics regarding new technology and practices. Students will be assigned into groups of 2-3 and will create a presentation on one of the given topics. Presentations should discuss what the technology can do, how it works, what useful applications it has, examples & use cases, and outline how they would create a project using that technology.
 
 ## Groups
 
-| Group | Topic | Students |
-|-------|-------|----------|
-| 1     | _TBD_ | @danatgold, @jrkgonzalez |
-| 2     | _TBD_ | @luispaladino, @maaikepull |
-| 3     | _TBD_ | @molliecoyne4, @rpower10 |
-| 4     | _TBD_ | @sunjaybahadur, @alliebsmith |
+| Group | Students | Topic | 
+|-------|----------|-------|
+| 1     | @danatgold, @jrkgonzalez  | Virtual & Augmented Reality|
+| 2     | @luispaladino, @maaikepull | _TBD_ | 
+| 3     | @molliecoyne4, @rpower10 | Internet of Things (Devices) | 
+| 4     | @sunjaybahadur, @alliebsmith | Machine Learning & Artificial Intelligence | 
 
 _Originally posted [here](https://coding-for-creatives-winter-2017.github.io/examples/Group-Picker)._
 
@@ -30,12 +32,25 @@ _Originally posted [here](https://coding-for-creatives-winter-2017.github.io/exa
 * _N/A_
 
 ### Week 7 (11/13)
-* **Group 1** - _TBD_
-* **Group 2** - _TBD_
+* **Group 1** - @danatgold, @jrkgonzalez
+* **Group 2** - @luispaladino, @maaikepull
 
-### Week 7 (11/20)
+### Week 8 (11/20)
 * _NO CLASS_
 
 ### Week 9 (11/27)
-* **Group 3** - _TBD_
-* **Group 4** - _TBD_
+* **Group 3** - @molliecoyne4, @rpower10
+* **Group 4** - @sunjaybahadur, @alliebsmith
+
+
+## Format
+
+* **10 minute presentation on topic**
+  * Slideshow presentation using Google Presentation or Keynote
+* **Explanation of topic**
+  * How technology works
+  * Where it can be applied
+  * How it can benefit people/companies
+* **Examples of existing use**
+* **Possible uses**
+  * Exploration in product design or advertising campaigns
