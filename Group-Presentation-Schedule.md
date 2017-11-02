@@ -7,7 +7,7 @@ Students will be given a variety of topics regarding new technology and practice
 | Group | Students | Topic | 
 |-------|----------|-------|
 | 1     | @danatgold, @jrkgonzalez  | Virtual & Augmented Reality|
-| 2     | @luispaladino, @maaikepull | _TBD_ | 
+| 2     | @luispaladino, @maaikepull | Conversational Interfaces (Bots & Voice) | 
 | 3     | @molliecoyne4, @rpower10 | Internet of Things (Devices) | 
 | 4     | @sunjaybahadur, @alliebsmith | Machine Learning & Artificial Intelligence | 
 
