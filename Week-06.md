@@ -6,4 +6,6 @@
   * Update your bouncing ball sketch using the following concepts discussed in class / p5 video
 functions, object, array
   * Push your files to Week 6 folder in your coding-for-creatives-class repository
-* Finalize your [final project](https://github.com/coding-for-creatives-winter-2017/class/wiki/Final-Projects) idea. Present your idea (show visual sketches or mockups for your idea) next week in class.
+* Finalize your [final project](https://github.com/coding-for-creatives-winter-2017/class/wiki/Final-Projects) idea.
+  * Email instructor by 8am on Week 07 (11/09) with your concept & sketches.
+  * Prepare to present your idea (show visual sketches or mockups for your idea) next week in class. Cover concept, technology to be used, and your approach. (Approx. 5 minutes per presentation.)
