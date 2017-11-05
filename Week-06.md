@@ -1,1 +1,9 @@
-_TBD_
+## Assignments
+
+* Complete the following p5 video tutorials
+  * [5.1](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16), [5.2](https://www.youtube.com/watch?v=zkc417YapfE&index=17&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), [5.4](https://www.youtube.com/watch?v=QoFWCPVpWUE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=19), [6.2](https://www.youtube.com/watch?v=RXWO3mFuW-I&index=21&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), [6.4](https://www.youtube.com/watch?v=F3GeM_KrGjI&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=23), [6.5](https://www.youtube.com/watch?v=EyG_2AdHlzY&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=24)
+* Coding
+  * Update your bouncing ball sketch using the following concepts discussed in class / p5 video
+functions, object, array
+  * Push your files to Week 6 folder in your coding-for-creatives-class repository
+* Finalize your [final project](#) idea. Present your idea (show visual sketches or mockups for your idea) next week in class.
