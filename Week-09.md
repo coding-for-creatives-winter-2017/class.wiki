@@ -45,6 +45,7 @@ With Github pages, you can code on your computer and them commit & push the chan
     ```
     git checkout --orphan gh-pages
     git reset -- *
+    git rm -rf *
     ```
 1. Create your new files (`index.html`, `styles.css`, `script.js`, etc).
 1. Commit your changes and push to your repo under the `gh-pages` branch.
